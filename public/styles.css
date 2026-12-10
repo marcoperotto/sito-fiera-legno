@@ -210,35 +210,6 @@ a {
   align-items: center;
 }
 
-.top-bar-landing {
-  justify-content: space-between;
-  gap: 0.75rem 1rem;
-  flex-wrap: wrap;
-}
-
-.top-discover {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0.35rem 0.85rem;
-  color: var(--ink);
-  font-weight: 600;
-  text-decoration: none;
-  background: var(--sun);
-  border: 2px solid var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
-}
-
-.top-discover:hover,
-.top-discover:focus-visible {
-  transform: translate(-1px, -1px);
-  box-shadow: 4px 4px 0 var(--ink);
-}
-
-.hero-cta {
-  margin: 0.85rem 0 0;
-}
-
 .brand {
   display: inline-flex;
   align-items: center;
@@ -601,15 +572,34 @@ h1 .place-line {
   margin-top: 0.15rem;
 }
 
-.site-footer a {
-  color: var(--sun);
-  font-weight: 600;
-  text-underline-offset: 0.14em;
+.footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.25rem;
 }
 
-.site-footer a:hover,
-.site-footer a:focus-visible {
-  color: var(--cream);
+.footer-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.55rem 1.2rem;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--sun);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.footer-cta:hover,
+.footer-cta:focus-visible {
+  color: var(--ink);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
 }
 
 .nowrap {
@@ -796,13 +786,13 @@ h1 .place-line {
   .brand-emblem,
   .announce,
   .btn,
-  .draft-banner,
+  .footer-cta,
   .page-nav a {
     border: 2px solid CanvasText;
   }
 }
 
-/* ——— Pagine Tavagnasco (bozza) ——— */
+/* ——— Pagina Tavagnasco ——— */
 
 .page-tavagnasco .shapes {
   display: none;
@@ -816,20 +806,6 @@ h1 .place-line {
   background: rgba(255, 247, 236, 0.92);
   border-bottom: 1px solid rgba(122, 62, 22, 0.12);
   backdrop-filter: blur(8px);
-}
-
-.draft-banner {
-  position: relative;
-  z-index: 2;
-  margin: 0;
-  padding: 0.45rem 1rem;
-  text-align: center;
-  color: var(--cream);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  background: var(--wood);
 }
 
 .top-bar-page {
@@ -1301,12 +1277,15 @@ h1 .place-line {
     animation: none;
   }
 
-  .text-cta {
+  .text-cta,
+  .footer-cta {
     transition: none;
   }
 
   .text-cta:hover,
-  .text-cta:focus-visible {
+  .text-cta:focus-visible,
+  .footer-cta:hover,
+  .footer-cta:focus-visible {
     transform: none;
   }
 

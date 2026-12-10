@@ -9,7 +9,7 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | Percorso | Ruolo |
 | --- | --- |
 | `public/index.html` | Landing page |
-| `public/tavagnasco/` | Pagina bozza su Tavagnasco (non collegata dalla landing, `noindex`) |
+| `public/tavagnasco/` | Guida a Tavagnasco (collegata dalla landing) |
 | `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
 | `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |
 | `public/tavagnasco/media/` | Foto WebP da VisitaTavagnasco |
@@ -65,6 +65,6 @@ Tenuti: italiano, palette legno, anelli, font Fraunces e Inter in locale, icona 
 
 La pagina è solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria.
 
-## Pagine Tavagnasco (bozza)
+## Pagina Tavagnasco
 
-In `public/tavagnasco/` c’è una pagina unica in italiano sul paese (territorio, cosa vedere, sentieri, sport, dove dormire, dove mangiare). È una bozza: banner «non ancora pubblicata», meta `noindex, nofollow`, nessun link dalla landing. I testi riassumono fonti pubbliche; itinerari dal [Comune](https://www.comune.tavagnasco.to.it/it-it/vivere-il-comune/itinerari); foto e indirizzi ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con WebP in `public/tavagnasco/media/`. Si pubblica solo quando si decide di collegarla e togliere bozza/`noindex`.
+In `public/tavagnasco/` c’è una pagina unica in italiano sul paese (territorio, storia, cosa vedere, sentieri, sport, dove dormire, dove mangiare). Dalla landing si apre con il bottone «Scopri il Paese» nella barra verde in basso. I testi riassumono fonti pubbliche; itinerari dal [Comune](https://www.comune.tavagnasco.to.it/it-it/vivere-il-comune/itinerari); foto e indirizzi ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con WebP in `public/tavagnasco/media/`.

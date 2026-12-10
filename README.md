@@ -8,11 +8,15 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 
 | Percorso | Ruolo |
 | --- | --- |
-| `public/index.html` | Landing page |
+| `public/index.html` | Landing page con manifesto ufficiale |
+| `public/media/` | Manifesto ufficiale e logo tronco (WebP/PNG) |
+| `public/logo.svg` | Logo ufficiale (versione vettoriale) |
 | `public/tavagnasco/` | Guida a Tavagnasco (collegata dalla landing) |
 | `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
 | `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |
 | `public/tavagnasco/media/` | Foto WebP da VisitaTavagnasco |
+| `public/espositori/` | Pagina per gli espositori: organizzazione delle aree |
+| `public/espositori/media/` | Foto delle aree espositive, ristoro e parcheggio |
 | `public/404.html` | Pagina per gli indirizzi inesistenti |
 | `public/styles.css` | Aspetto (legno, solo CSS) |
 | `public/favicon.svg` | Icona SVG |
@@ -24,7 +28,7 @@ Non ci sono dipendenze da installare e non c’è uno script di build.
 
 ## Contenuto
 
-La pagina mostra il nome della fiera, l’edizione 2027, Tavagnasco (Torino), Piemonte, le date confermate (sabato 28 e domenica 29 agosto 2027), il conto alla rovescia e la frase sul programma in fase di definizione.
+La landing mostra il manifesto ufficiale, il nome della fiera, lo slogan «Il valore di un territorio in ogni venatura», le date (28–29 agosto 2027), il conto alla rovescia e i collegamenti a espositori e guida al paese.
 
 Il conto alla rovescia parte dal 28 agosto 2027 alle 09:00, ora di Roma. Quell’orario non è mostrato come orario di apertura. Dalle 09:00 del 28 fino alla fine del 29 agosto (ora di Roma) il testo diventa «La fiera è in corso.» Dal 30 agosto: «L’edizione 2027 si è conclusa.»
 
@@ -68,3 +72,7 @@ La pagina è solo una landing: non ci sono le sezioni programma, espositori, ora
 ## Pagina Tavagnasco
 
 In `public/tavagnasco/` c’è una pagina unica in italiano sul paese (territorio, storia, cosa vedere, sentieri, sport, dove dormire, dove mangiare). Dalla landing si apre con il bottone «Scopri il Paese» nella barra verde in basso. I testi riassumono fonti pubbliche; itinerari dal [Comune](https://www.comune.tavagnasco.to.it/it-it/vivere-il-comune/itinerari); foto e indirizzi ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con WebP in `public/tavagnasco/media/`.
+
+## Pagina Espositori
+
+In `public/espositori/` c’è la scheda dedicata a chi vuole esporre: area al coperto (2.400&nbsp;m²), area all’aperto (2.000&nbsp;m²), area espositiva–dimostrativa (5.000&nbsp;m²), dimostrazioni in campo, conferenze, punti ristoro e parcheggio. Si apre dalla landing con «Per gli espositori». Le foto sono in `public/espositori/media/`.

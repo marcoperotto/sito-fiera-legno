@@ -8,7 +8,8 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 
 | Percorso | Ruolo |
 | --- | --- |
-| `public/index.html` | Landing page |
+| `public/index.html` | Landing page con manifesto ufficiale |
+| `public/media/` | Manifesto ufficiale (WebP) |
 | `public/tavagnasco/` | Guida a Tavagnasco (collegata dalla landing) |
 | `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
 | `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |
@@ -26,7 +27,7 @@ Non ci sono dipendenze da installare e non c’è uno script di build.
 
 ## Contenuto
 
-La pagina mostra il nome della fiera, l’edizione 2027, Tavagnasco (Torino), Piemonte, le date confermate (sabato 28 e domenica 29 agosto 2027), il conto alla rovescia e la frase sul programma in fase di definizione.
+La landing mostra il manifesto ufficiale, il nome della fiera, lo slogan «Il valore di un territorio in ogni venatura», le date (28–29 agosto 2027), il conto alla rovescia e i collegamenti a espositori e guida al paese.
 
 Il conto alla rovescia parte dal 28 agosto 2027 alle 09:00, ora di Roma. Quell’orario non è mostrato come orario di apertura. Dalle 09:00 del 28 fino alla fine del 29 agosto (ora di Roma) il testo diventa «La fiera è in corso.» Dal 30 agosto: «L’edizione 2027 si è conclusa.»
 

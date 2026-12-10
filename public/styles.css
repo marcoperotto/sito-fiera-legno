@@ -878,20 +878,20 @@ h1 .place-line {
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
-  padding: 0.35rem 0.55rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
+  padding: 0.4rem 0.65rem;
+  border: 2px solid transparent;
 }
 
 .page-nav a:hover,
 .page-nav a:focus-visible {
   background: rgba(232, 192, 122, 0.45);
-  border-color: rgba(28, 20, 14, 0.12);
+  border-color: rgba(28, 20, 14, 0.35);
 }
 
 .page-nav a[aria-current="true"] {
   background: var(--sun);
   border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
 }
 
 .place-hero,

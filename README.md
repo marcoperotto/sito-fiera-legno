@@ -9,6 +9,10 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | Percorso | Ruolo |
 | --- | --- |
 | `public/index.html` | Landing page |
+| `public/tavagnasco/` | Guida a Tavagnasco (collegata dalla landing) |
+| `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
+| `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |
+| `public/tavagnasco/media/` | Foto WebP da VisitaTavagnasco |
 | `public/404.html` | Pagina per gli indirizzi inesistenti |
 | `public/styles.css` | Aspetto (legno, solo CSS) |
 | `public/favicon.svg` | Icona SVG |
@@ -60,3 +64,7 @@ Aprire `http://127.0.0.1:8765/`. I percorsi di CSS, font e icona sono assoluti d
 Tenuti: italiano, palette legno, anelli, font Fraunces e Inter in locale, icona SVG, pubblicazione da `public/`, date 28 e 29 agosto 2027, conto alla rovescia e trucioli di legno.
 
 La pagina è solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria.
+
+## Pagina Tavagnasco
+
+In `public/tavagnasco/` c’è una pagina unica in italiano sul paese (territorio, storia, cosa vedere, sentieri, sport, dove dormire, dove mangiare). Dalla landing si apre con il bottone «Scopri il Paese» nella barra verde in basso. I testi riassumono fonti pubbliche; itinerari dal [Comune](https://www.comune.tavagnasco.to.it/it-it/vivere-il-comune/itinerari); foto e indirizzi ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con WebP in `public/tavagnasco/media/`.

@@ -878,20 +878,20 @@ h1 .place-line {
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
-  padding: 0.35rem 0.55rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
+  padding: 0.4rem 0.65rem;
+  border: 2px solid transparent;
 }
 
 .page-nav a:hover,
 .page-nav a:focus-visible {
   background: rgba(232, 192, 122, 0.45);
-  border-color: rgba(28, 20, 14, 0.12);
+  border-color: rgba(28, 20, 14, 0.35);
 }
 
 .page-nav a[aria-current="true"] {
   background: var(--sun);
   border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
 }
 
 .place-hero,
@@ -903,14 +903,16 @@ h1 .place-line {
 
 .place-hero {
   padding: 1.8rem 0 2.6rem;
+  text-align: center;
   background:
-    linear-gradient(160deg, rgba(232, 192, 122, 0.5) 0%, transparent 46%),
-    linear-gradient(20deg, rgba(11, 92, 51, 0.12) 0%, transparent 50%),
-    radial-gradient(ellipse at 78% 18%, rgba(255, 138, 42, 0.18), transparent 42%);
+    linear-gradient(160deg, rgba(232, 192, 122, 0.42) 0%, transparent 46%),
+    linear-gradient(20deg, rgba(47, 90, 56, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 78% 18%, rgba(196, 90, 26, 0.14), transparent 42%);
 }
 
 .place-hero-inner {
-  max-width: 38rem;
+  max-width: 40rem;
+  margin-inline: auto;
   animation: rise-in 0.7s ease-out both;
 }
 
@@ -938,10 +940,50 @@ h1 .place-line {
 }
 
 .place-lead {
-  margin: 0;
+  margin: 0 auto;
   max-width: 32rem;
   font-size: 1.14rem;
   line-height: 1.45;
+}
+
+.page-tavagnasco .section-head {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.page-tavagnasco .section-lede {
+  margin-inline: auto;
+}
+
+.page-404 .top-bar {
+  justify-content: center;
+}
+
+.page-404-inner {
+  text-align: center;
+  padding: 2rem 0 3rem;
+}
+
+.page-404-inner .place-title {
+  font-size: clamp(2.4rem, 8vw, 4rem);
+}
+
+.page-404-inner .expo-back {
+  display: flex;
+  justify-content: center;
+}
+
+.page-404-inner .btn-cta {
+  width: min(22rem, 100%);
+}
+
+.expo-back {
+  display: flex;
+  justify-content: center;
+}
+
+.expo-back .btn-cta {
+  width: min(22rem, 100%);
 }
 
 .page-tavagnasco .wrap {
@@ -1421,7 +1463,7 @@ h1 .place-line {
 /* ——— Pagina Espositori ——— */
 
 .page-espositori .place-title {
-  max-width: 12ch;
+  max-width: none;
 }
 
 .expo-summary {

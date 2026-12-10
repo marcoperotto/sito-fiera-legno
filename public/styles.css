@@ -1597,10 +1597,76 @@ h1 .place-line {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem 0.75rem;
+  gap: 0.95rem 0.85rem;
   justify-content: center;
   align-items: flex-start;
-  margin-top: 0.35rem;
+  margin-top: 0.45rem;
+}
+
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 52px;
+  padding: 0.7rem 1.15rem 0.7rem 1.25rem;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.15;
+  text-decoration: none;
+  background: var(--sun);
+  border: 2.5px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-cta-dark {
+  color: var(--cream);
+  background: var(--pine);
+}
+
+.btn-cta-go {
+  display: inline-grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  font-size: 1.05rem;
+  line-height: 1;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  flex: none;
+}
+
+.btn-cta:hover,
+.btn-cta:focus-visible {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.btn-cta:hover .btn-cta-go,
+.btn-cta:focus-visible .btn-cta-go {
+  transform: translateX(2px);
+}
+
+.btn-cta-dark:hover,
+.btn-cta-dark:focus-visible {
+  color: var(--ink);
+  background: var(--sun);
+}
+
+.btn-cta-soon {
+  color: rgba(28, 20, 14, 0.55);
+  background: rgba(250, 246, 239, 0.7);
+  border-style: dashed;
+  box-shadow: none;
+  cursor: default;
+}
+
+.btn-cta-soon:hover,
+.btn-cta-soon:focus-visible {
+  transform: none;
+  box-shadow: none;
 }
 
 .cta-stack {
@@ -1615,18 +1681,6 @@ h1 .place-line {
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-}
-
-.text-cta-soft {
-  color: var(--ink) !important;
-  background: var(--cream);
-  cursor: default;
-}
-
-.text-cta-soft:hover,
-.text-cta-soft:focus-visible {
-  transform: none;
-  box-shadow: 3px 3px 0 var(--ink);
 }
 
 .hero-manifesto .countdown {
@@ -1648,15 +1702,18 @@ h1 .place-line {
   font-size: clamp(1.7rem, 5vw, 2.35rem);
 }
 
-.text-cta-ghost {
-  color: var(--cream) !important;
-  background: var(--bark);
-}
+@media (prefers-reduced-motion: reduce) {
+  .btn-cta,
+  .btn-cta-go {
+    transition: none;
+  }
 
-.text-cta-ghost:hover,
-.text-cta-ghost:focus-visible {
-  color: var(--ink) !important;
-  background: var(--sun);
+  .btn-cta:hover,
+  .btn-cta:focus-visible,
+  .btn-cta:hover .btn-cta-go,
+  .btn-cta:focus-visible .btn-cta-go {
+    transform: none;
+  }
 }
 
 @media (min-width: 48rem) {

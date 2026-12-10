@@ -764,6 +764,27 @@ h1 .place-line {
 
 /* ——— Pagine Tavagnasco (bozza) ——— */
 
+.page-tavagnasco .shapes {
+  opacity: 0.45;
+}
+
+.page-tavagnasco .blob-a {
+  top: 8%;
+  right: -4rem;
+}
+
+.page-tavagnasco .blob-b {
+  bottom: auto;
+  top: 42%;
+  left: -3.5rem;
+}
+
+.page-tavagnasco .blob-c {
+  top: auto;
+  bottom: 12%;
+  right: 4%;
+}
+
 .draft-banner {
   position: relative;
   z-index: 2;
@@ -977,6 +998,12 @@ h1 .place-line {
   .text-cta:hover,
   .text-cta:focus-visible {
     transform: none;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .page-tavagnasco .shapes {
+    display: none;
   }
 }
 

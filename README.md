@@ -46,6 +46,8 @@ Nessun comando di build. La cartella da pubblicare è `public`.
 
 `wrangler.jsonc` pubblica già `./public` come sito statico (`assets.directory`, `not_found_handling`: `404-page`). Non serve un passo di build: il deploy usa quella cartella così com’è.
 
+Il blocco `previews` è vuoto di proposito. Workers Builds, sui branch diversi da `main`, esegue `npx wrangler preview`, e quel comando si ferma se il blocco manca. `npx wrangler deploy` (il comando del branch di produzione) non lo richiede. Gli asset non vanno ripetuti dentro `previews`.
+
 ## Anteprima in locale
 
 Dalla cartella `public`:

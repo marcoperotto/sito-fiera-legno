@@ -255,6 +255,7 @@ a {
 }
 
 .poster {
+  position: relative;
   display: grid;
   gap: 0.25rem;
 }
@@ -351,29 +352,70 @@ h1 .place-line {
 }
 
 .stamp {
-  display: grid;
-  place-items: center;
-  margin: 0.85rem 0 0.2rem;
+  position: relative;
+  height: 158px;
+  margin: 0.15rem 0 0.35rem;
 }
 
-.rings {
-  width: min(100%, 210px);
+.crew {
+  position: relative;
+  height: 100%;
+}
+
+.hero-jack {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  height: 146px;
+  margin-inline: auto;
+}
+
+.poster-copy,
+.announce,
+.poster-rest {
+  position: relative;
+  z-index: 3;
+}
+
+.sticker-art {
+  position: absolute;
+  z-index: 2;
   height: auto;
-  animation: wobble 7s ease-in-out infinite;
+  filter: drop-shadow(0 6px 0 rgba(28, 20, 14, 0.08));
 }
 
-.ring {
-  fill: none;
-  stroke: var(--pine);
-  stroke-width: 3.5;
-  stroke-dasharray: 520;
-  stroke-dashoffset: 520;
-  animation: draw 2.2s ease-out forwards;
+.sticker-tractor {
+  --tilt: -8deg;
+  top: 16.2rem;
+  left: 0;
+  width: 104px;
+  transform: rotate(-8deg);
 }
 
-.ring-b {
-  stroke: var(--wood);
-  animation-delay: 0.25s;
+.sticker-chipper {
+  --tilt: 8deg;
+  top: 14.2rem;
+  right: 0;
+  width: 92px;
+  transform: rotate(8deg);
+}
+
+.sticker-saw {
+  --tilt: 12deg;
+  top: 1.15rem;
+  right: 0;
+  width: 86px;
+  transform: rotate(12deg);
+}
+
+@media (max-width: 63.99rem) {
+  .poster-copy { order: 1; }
+  .stamp { order: 2; }
+  .announce { order: 3; }
+  .poster-rest { order: 4; }
 }
 
 .plaques {
@@ -577,12 +619,14 @@ h1 .place-line {
   background: #084828;
 }
 
-@keyframes draw {
-  to { stroke-dashoffset: 0; }
+@keyframes bob {
+  50% { transform: translateY(-8px); }
 }
 
-@keyframes wobble {
-  50% { transform: rotate(-4deg) translateY(-6px); }
+@keyframes wiggle {
+  0%, 100% { transform: rotate(var(--tilt, 0deg)); }
+  35% { transform: rotate(calc(var(--tilt, 0deg) - 7deg)) translateY(-6px); }
+  70% { transform: rotate(calc(var(--tilt, 0deg) + 6deg)); }
 }
 
 @keyframes drift {
@@ -598,9 +642,6 @@ h1 .place-line {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .rings {
-    width: min(100%, 260px);
-  }
 }
 
 @media (min-width: 64rem) {
@@ -620,11 +661,60 @@ h1 .place-line {
 
   .poster-copy { grid-area: copy; }
   .announce { grid-area: announce; margin-top: 1.15rem; }
-  .stamp { grid-area: stamp; margin: 0; }
+  .stamp {
+    grid-area: stamp;
+    height: auto;
+    margin: 0;
+    align-self: center;
+  }
+
+  .crew {
+    width: min(100%, 420px);
+    height: auto;
+    margin-inline: auto;
+  }
+
   .poster-rest { grid-area: rest; }
 
-  .rings {
-    width: min(100%, 420px);
+  .hero-jack {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    transform: none;
+  }
+
+  .sticker-saw {
+    --tilt: 14deg;
+    top: 0.2rem;
+    right: 0.4rem;
+    left: auto;
+    bottom: auto;
+    width: 168px;
+    transform: rotate(14deg);
+  }
+
+  .sticker-chipper {
+    --tilt: -8deg;
+    top: 7.5rem;
+    right: 27rem;
+    left: auto;
+    bottom: auto;
+    width: 176px;
+    transform: rotate(-8deg);
+  }
+
+  .sticker-tractor {
+    --tilt: 8deg;
+    top: 28.4rem;
+    left: 33.8rem;
+    right: auto;
+    bottom: auto;
+    width: 176px;
+    transform: rotate(8deg);
   }
 
   h1 .display {
@@ -632,16 +722,25 @@ h1 .place-line {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .rings,
-  .ring,
-  .blob,
-  .chip {
-    animation: none;
+@media (prefers-reduced-motion: no-preference) {
+  .hero-jack {
+    animation: bob 3.4s ease-in-out infinite;
   }
+}
 
-  .ring {
-    stroke-dashoffset: 0;
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hero-jack:hover,
+  .sticker-art:hover {
+    animation: wiggle 0.5s ease-in-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blob,
+  .chip,
+  .hero-jack,
+  .sticker-art {
+    animation: none;
   }
 
   .chip {

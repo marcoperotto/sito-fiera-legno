@@ -881,6 +881,10 @@ h1 .place-line {
   line-height: 1.45;
 }
 
+.page-tavagnasco .wrap {
+  width: min(68rem, calc(100% - 1.75rem));
+}
+
 .place-shell {
   width: min(68rem, calc(100% - 1.75rem));
 }

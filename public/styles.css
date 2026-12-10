@@ -1598,6 +1598,17 @@ h1 .place-line {
 
 .hero-manifesto .units {
   justify-content: center;
+  width: 100%;
+  max-width: none;
+}
+
+.hero-manifesto .unit {
+  min-width: 0;
+  padding: 0.65rem 0.35rem 0.55rem;
+}
+
+.hero-manifesto .unit b {
+  font-size: clamp(1.7rem, 5vw, 2.35rem);
 }
 
 .text-cta-ghost {
@@ -1657,5 +1668,6 @@ h1 .place-line {
 
   .hero-manifesto .units {
     justify-content: flex-start;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

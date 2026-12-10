@@ -321,10 +321,36 @@ h1 .place-line {
   box-shadow: 3px 3px 0 var(--ink);
 }
 
+.announce {
+  margin-top: 1.05rem;
+  padding: 1rem 1.05rem 1.1rem;
+  color: var(--ink);
+  background: var(--sun);
+  border: 3px solid var(--ink);
+  border-radius: 1.25rem;
+  box-shadow: 6px 6px 0 var(--pine);
+  transform: rotate(-1.25deg);
+}
+
+.announce-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.85rem, 7vw, 2.8rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.announce-text {
+  margin-top: 0.4rem;
+  font-size: clamp(1.05rem, 3.4vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
 .stamp {
   display: grid;
   place-items: center;
-  margin: 0.4rem 0 0.2rem;
+  margin: 0.85rem 0 0.2rem;
 }
 
 .rings {
@@ -490,16 +516,6 @@ h1 .place-line {
   transform: rotate(-1.5deg);
 }
 
-.soon {
-  max-width: 28rem;
-  margin-top: 1.25rem;
-  padding: 0.85rem 1rem;
-  font-weight: 600;
-  background: var(--cream);
-  border: 2px dashed var(--pine);
-  border-radius: 1rem;
-}
-
 .site-footer {
   padding: 1.1rem 0 1.4rem;
   color: var(--cream);
@@ -593,12 +609,14 @@ h1 .place-line {
     grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.7fr);
     grid-template-areas:
       "copy stamp"
+      "announce stamp"
       "rest stamp";
     column-gap: 1.5rem;
     align-items: center;
   }
 
   .poster-copy { grid-area: copy; }
+  .announce { grid-area: announce; margin-top: 1.15rem; }
   .stamp { grid-area: stamp; margin: 0; }
   .poster-rest { grid-area: rest; }
 
@@ -634,7 +652,7 @@ h1 .place-line {
   .sticker-edition,
   .where,
   .brand-emblem,
-  .soon,
+  .announce,
   .btn {
     border: 2px solid CanvasText;
   }

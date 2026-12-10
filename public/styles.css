@@ -210,6 +210,35 @@ a {
   align-items: center;
 }
 
+.top-bar-landing {
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+}
+
+.top-discover {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.35rem 0.85rem;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--sun);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.top-discover:hover,
+.top-discover:focus-visible {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.hero-cta {
+  margin: 0.85rem 0 0;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -570,6 +599,17 @@ h1 .place-line {
 
 .site-footer p + p {
   margin-top: 0.15rem;
+}
+
+.site-footer a {
+  color: var(--sun);
+  font-weight: 600;
+  text-underline-offset: 0.14em;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: var(--cream);
 }
 
 .nowrap {

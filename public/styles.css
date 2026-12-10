@@ -826,7 +826,7 @@ h1 .place-line {
   border-color: rgba(28, 20, 14, 0.12);
 }
 
-.page-nav a[aria-current="page"] {
+.page-nav a[aria-current="true"] {
   background: var(--sun);
   border-color: var(--ink);
 }

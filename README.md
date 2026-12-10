@@ -66,4 +66,4 @@ La pagina è solo una landing: non ci sono le sezioni programma, espositori, ora
 
 ## Pagine Tavagnasco (bozza)
 
-In `public/tavagnasco/` ci sono due pagine in italiano sul paese (territorio, luoghi, sentieri, sport). Sono bozze: banner «non ancora pubblicata», meta `noindex, nofollow`, nessun link dalla landing. I testi riassumono fonti pubbliche, in particolare [comune.tavagnasco.to.it](https://www.comune.tavagnasco.to.it/) e VisitaTavagnasco. Si pubblicano solo quando si decide di collegarle e togliere bozza/`noindex`.
+In `public/tavagnasco/` ci sono due pagine in italiano sul paese (territorio, cosa vedere, dove dormire, dove mangiare, sentieri, sport). Sono bozze: banner «non ancora pubblicata», meta `noindex, nofollow`, nessun link dalla landing. I testi riassumono fonti pubbliche; foto e indirizzi delle schede ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con file WebP in `public/tavagnasco/media/`. Si pubblicano solo quando si decide di collegarle e togliere bozza/`noindex`.

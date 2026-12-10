@@ -954,6 +954,80 @@ h1 .place-line {
   box-shadow: 5px 5px 0 var(--ink);
 }
 
+.spot-list {
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.spot {
+  display: grid;
+  gap: 0.85rem;
+  align-items: start;
+}
+
+.spot-media {
+  margin: 0;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 rgba(28, 20, 14, 0.18);
+  background: var(--cream);
+}
+
+.spot-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.spot-body h3 {
+  margin: 0 0 0.35rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.spot-body p {
+  margin: 0 0 0.55rem;
+}
+
+.spot-body p:last-child {
+  margin-bottom: 0;
+}
+
+.spot-kind {
+  margin: 0 0 0.25rem !important;
+  color: var(--wood);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.spot-meta {
+  color: rgba(28, 20, 14, 0.78);
+  font-size: 0.95rem;
+}
+
+.spot-body a {
+  color: var(--pine);
+  font-weight: 600;
+  text-underline-offset: 0.14em;
+}
+
+.photo-credit {
+  margin: 1.1rem auto 0;
+  max-width: 40rem;
+  color: rgba(28, 20, 14, 0.62);
+  font-size: 0.82rem;
+}
+
 .source-list {
   margin: 0.75rem 0 0;
   padding: 0;
@@ -1018,5 +1092,24 @@ h1 .place-line {
 
   .place-section .prose h3:first-of-type {
     margin-top: 1.25rem;
+  }
+
+  .spot-list {
+    gap: 2rem 1.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spot-list-compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .spot {
+    gap: 0.95rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .spot-list:not(.spot-list-compact) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

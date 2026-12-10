@@ -13,6 +13,8 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
 | `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |
 | `public/tavagnasco/media/` | Foto WebP da VisitaTavagnasco |
+| `public/espositori/` | Pagina per gli espositori: organizzazione delle aree |
+| `public/espositori/media/` | Foto delle aree espositive, ristoro e parcheggio |
 | `public/404.html` | Pagina per gli indirizzi inesistenti |
 | `public/styles.css` | Aspetto (legno, solo CSS) |
 | `public/favicon.svg` | Icona SVG |
@@ -68,3 +70,7 @@ La pagina è solo una landing: non ci sono le sezioni programma, espositori, ora
 ## Pagina Tavagnasco
 
 In `public/tavagnasco/` c’è una pagina unica in italiano sul paese (territorio, storia, cosa vedere, sentieri, sport, dove dormire, dove mangiare). Dalla landing si apre con il bottone «Scopri il Paese» nella barra verde in basso. I testi riassumono fonti pubbliche; itinerari dal [Comune](https://www.comune.tavagnasco.to.it/it-it/vivere-il-comune/itinerari); foto e indirizzi ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con WebP in `public/tavagnasco/media/`.
+
+## Pagina Espositori
+
+In `public/espositori/` c’è la scheda dedicata a chi vuole esporre: area al coperto (2.400&nbsp;m²), area all’aperto (2.000&nbsp;m²), area espositiva–dimostrativa (5.000&nbsp;m²), dimostrazioni in campo, conferenze, punti ristoro e parcheggio. Si apre dalla landing con «Per gli espositori». Le foto sono in `public/espositori/media/`.

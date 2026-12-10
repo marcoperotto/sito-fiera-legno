@@ -602,6 +602,28 @@ h1 .place-line {
   box-shadow: 5px 5px 0 var(--ink);
 }
 
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.footer-cta-alt {
+  color: var(--cream);
+  background: transparent;
+  border-color: var(--cream);
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+.footer-cta-alt:hover,
+.footer-cta-alt:focus-visible {
+  color: var(--ink);
+  background: var(--sun);
+  border-color: var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
 .nowrap {
   white-space: nowrap;
 }
@@ -1357,5 +1379,81 @@ h1 .place-line {
 
   .fold[open] .fold-panel {
     max-width: 46rem;
+  }
+}
+
+/* ——— Pagina Espositori ——— */
+
+.page-espositori .place-title {
+  max-width: 12ch;
+}
+
+.expo-summary {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.expo-summary li {
+  padding: 0.85rem 1rem;
+  background: rgba(255, 250, 243, 0.72);
+  border-left: 4px solid var(--pine);
+}
+
+.expo-summary strong {
+  color: var(--pine);
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.venue-shot {
+  margin: 0.35rem 0 0;
+}
+
+.venue-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2.5px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  background: var(--cream);
+}
+
+.venue-shot figcaption {
+  margin-top: 0.65rem;
+  color: rgba(28, 20, 14, 0.78);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.venue-grid {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.expo-back {
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 48rem) {
+  .expo-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem 1rem;
+  }
+
+  .venue-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-cta-alt:hover,
+  .footer-cta-alt:focus-visible {
+    transform: none;
   }
 }

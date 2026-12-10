@@ -312,9 +312,12 @@ h1 .place-line {
 .where {
   display: inline-block;
   margin-top: 0.9rem;
-  padding: 0.4rem 0.8rem;
+  padding: 0.42rem 0.75rem;
   color: var(--cream);
+  font-size: 0.98rem;
   font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
   background: var(--pine);
   border: 2px solid var(--ink);
   border-radius: 999px;

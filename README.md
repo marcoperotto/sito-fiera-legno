@@ -1,6 +1,6 @@
 # Fiera del Legno di Tavagnasco 2027
 
-Landing page statica, in italiano, dell’edizione 2027. HTML e CSS, senza build, senza backend e senza JavaScript.
+Landing page statica, in italiano, dell’edizione 2027. HTML e CSS, senza build e senza backend. L’unico script è il conto alla rovescia; senza JavaScript restano visibili le date.
 
 Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impostazioni GitHub non si configurano da questo repository: vanno collegati a parte, quando la pagina sarà pronta da pubblicare.
 
@@ -17,17 +17,13 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 
 Non ci sono dipendenze da installare e non c’è uno script di build.
 
-## Segnaposto
+## Contenuto
 
-Nome della fiera, edizione 2027 e località (Tavagnasco, Piemonte) sono gli unici dati sulla fiera inseriti. Date, orari, prezzi, indirizzo, espositori, contatti, testi descrittivi, logo, fotografie e mappa **non** sono stati inventati.
+La pagina mostra il nome della fiera, l’edizione 2027, Tavagnasco (Piemonte), le date confermate (sabato 28 e domenica 29 agosto 2027), il conto alla rovescia e la frase sul programma in fase di definizione.
 
-Ogni dato mancante è scritto così:
+Il conto alla rovescia parte dal 28 agosto 2027 alle 09:00, ora di Roma. Quell’orario non è mostrato come orario di apertura. Dalle 09:00 del 28 fino alla fine del 29 agosto (ora di Roma) il testo diventa «La fiera è in corso.» Dal 30 agosto: «L’edizione 2027 si è conclusa.»
 
-`[DA DEFINIRE: che cosa manca]`
-
-e ha la classe `ph` (fondo giallo, bordo tratteggiato). Per sostituirlo: inserire il testo vero e togliere la classe `ph`. Non pubblicare la pagina finché i segnaposto visibili non sono stati sostituiti o accettati di proposito.
-
-Anche la meta description è un segnaposto. Va aggiornata prima della pubblicazione.
+L’unico segnaposto è il logo, nel formato `[DA DEFINIRE: logo]` con bordo tratteggiato.
 
 ## Cloudflare
 
@@ -58,8 +54,8 @@ python3 -m http.server 8765
 
 Aprire `http://127.0.0.1:8765/`. I percorsi di CSS, font e icona sono assoluti dalla radice del sito (`/styles.css`, `/fonts/…`, `/favicon.svg`).
 
-## Rispetto alla pagina precedente
+## Rispetto alle versioni precedenti
 
-Tenuti: italiano, palette legno (corteccia, miele, segatura), motivo degli anelli, font Fraunces e Inter in locale con le licenze OFL, icona SVG a anelli, `theme-color`, pubblicazione statica da `public/` indicata in `wrangler.jsonc`.
+Tenuti: italiano, palette legno, anelli, font Fraunces e Inter in locale, icona SVG, pubblicazione da `public/`, date 28 e 29 agosto 2027, conto alla rovescia e trucioli di legno.
 
-Tolti: la data «sabato 28 e domenica 29 agosto 2027» (titolo, meta tag, testo visibile), il conto alla rovescia verso il 28 agosto 2027 alle 9:00 e il JavaScript dei trucioli. Quei dati non risultano forniti. Al loro posto ci sono segnaposto e le sezioni della landing (introduzione, programma, espositori, orari, come arrivare, contatti, galleria).
+La pagina è di nuovo solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria. Il logo resta un segnaposto.

@@ -47,8 +47,7 @@
         <span class="brand-name">Fiera del Legno</span>
       </a>
       <nav class="page-nav" aria-label="Sezioni di Tavagnasco" data-page-nav>
-        <a href="#inizio" aria-current="true">Il paese</a>
-        <a href="#territorio">Territorio</a>
+        <a href="#territorio" aria-current="true">Territorio</a>
         <a href="#storia">Storia</a>
         <a href="#cosa-vedere">Cosa vedere</a>
         <a href="#cosa-fare">Cosa fare</a>
@@ -60,7 +59,7 @@
   </header>
 
   <main id="contenuto" tabindex="-1">
-    <header class="place-hero" id="inizio" aria-labelledby="titolo-tavagnasco">
+    <header class="place-hero" aria-labelledby="titolo-tavagnasco">
       <div class="wrap place-shell">
         <div class="place-hero-inner">
           <p class="place-kicker">Torino · Canavese</p>
@@ -803,8 +802,8 @@
 
       function openFromHash() {
         var id = (location.hash || "").replace(/^#/, "");
-        if (!id) {
-          setCurrent("inizio");
+        if (!id || id === "inizio") {
+          setCurrent("territorio");
           return;
         }
         if (id === "sentieri" || id === "pro-loco") {
@@ -839,7 +838,7 @@
           entries.forEach(function (entry) {
             visible[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
           });
-          var bestId = "inizio";
+          var bestId = "territorio";
           var bestRatio = 0;
           sectionIds.forEach(function (id) {
             var ratio = visible[id] || 0;

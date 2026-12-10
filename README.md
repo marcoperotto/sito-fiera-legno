@@ -23,7 +23,7 @@ La pagina mostra il nome della fiera, l’edizione 2027, Tavagnasco (Piemonte), 
 
 Il conto alla rovescia parte dal 28 agosto 2027 alle 09:00, ora di Roma. Quell’orario non è mostrato come orario di apertura. Dalle 09:00 del 28 fino alla fine del 29 agosto (ora di Roma) il testo diventa «La fiera è in corso.» Dal 30 agosto: «L’edizione 2027 si è conclusa.»
 
-L’unico segnaposto è il logo, nel formato `[DA DEFINIRE: logo]` con bordo tratteggiato.
+Il marchio in testata è il nome con gli anelli. Non c’è un segnaposto del logo.
 
 ## Cloudflare
 
@@ -58,4 +58,4 @@ Aprire `http://127.0.0.1:8765/`. I percorsi di CSS, font e icona sono assoluti d
 
 Tenuti: italiano, palette legno, anelli, font Fraunces e Inter in locale, icona SVG, pubblicazione da `public/`, date 28 e 29 agosto 2027, conto alla rovescia e trucioli di legno.
 
-La pagina è di nuovo solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria. Il logo resta un segnaposto.
+La pagina è solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria.

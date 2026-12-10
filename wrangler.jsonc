@@ -5,5 +5,8 @@
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
-  }
+  },
+  // Obbligatorio per il comando di anteprima delle pull request (`npx wrangler preview`).
+  // Resta vuoto: gli asset e la compatibility date stanno al livello superiore.
+  "previews": {}
 }

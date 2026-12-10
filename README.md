@@ -1,1 +1,61 @@
-# sito-fiera-legno
+# Fiera del Legno di Tavagnasco 2027
+
+Landing page statica, in italiano, dell’edizione 2027. HTML e CSS, senza build e senza backend. L’unico script è il conto alla rovescia; senza JavaScript restano visibili le date.
+
+Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impostazioni GitHub non si configurano da questo repository: vanno collegati a parte, quando la pagina sarà pronta da pubblicare.
+
+## Struttura
+
+| Percorso | Ruolo |
+| --- | --- |
+| `public/index.html` | Landing page |
+| `public/404.html` | Pagina per gli indirizzi inesistenti |
+| `public/styles.css` | Aspetto (legno, solo CSS) |
+| `public/favicon.svg` | Icona SVG |
+| `public/fonts/` | Fraunces e Inter, SIL Open Font License, ospitati in locale |
+| `wrangler.jsonc` | Asset statici per Cloudflare Workers (`assets.directory`: `./public`) |
+
+Non ci sono dipendenze da installare e non c’è uno script di build.
+
+## Contenuto
+
+La pagina mostra il nome della fiera, l’edizione 2027, Tavagnasco (Torino), Piemonte, le date confermate (sabato 28 e domenica 29 agosto 2027), il conto alla rovescia e la frase sul programma in fase di definizione.
+
+Il conto alla rovescia parte dal 28 agosto 2027 alle 09:00, ora di Roma. Quell’orario non è mostrato come orario di apertura. Dalle 09:00 del 28 fino alla fine del 29 agosto (ora di Roma) il testo diventa «La fiera è in corso.» Dal 30 agosto: «L’edizione 2027 si è conclusa.»
+
+Il marchio in testata è il nome con gli anelli. Non c’è un segnaposto del logo.
+
+## Cloudflare
+
+Nessun comando di build. La cartella da pubblicare è `public`.
+
+### Cloudflare Pages
+
+- Framework preset: None
+- Build command: lasciare vuoto
+- Build output directory: `public`
+- Root directory: radice del repository
+
+`public/404.html` è la pagina usata per i percorsi sconosciuti.
+
+### Cloudflare Workers (static assets)
+
+`wrangler.jsonc` pubblica già `./public` come sito statico (`assets.directory`, `not_found_handling`: `404-page`). Non serve un passo di build: il deploy usa quella cartella così com’è.
+
+Il blocco `previews` è vuoto di proposito. Workers Builds, sui branch diversi da `main`, esegue `npx wrangler preview`, e quel comando si ferma se il blocco manca. `npx wrangler deploy` (il comando del branch di produzione) non lo richiede. Gli asset non vanno ripetuti dentro `previews`.
+
+## Anteprima in locale
+
+Dalla cartella `public`:
+
+```bash
+python3 -m http.server 8765
+```
+
+Aprire `http://127.0.0.1:8765/`. I percorsi di CSS, font e icona sono assoluti dalla radice del sito (`/styles.css`, `/fonts/…`, `/favicon.svg`).
+
+## Rispetto alle versioni precedenti
+
+Tenuti: italiano, palette legno, anelli, font Fraunces e Inter in locale, icona SVG, pubblicazione da `public/`, date 28 e 29 agosto 2027, conto alla rovescia e trucioli di legno.
+
+La pagina è solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria.

@@ -9,9 +9,10 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | Percorso | Ruolo |
 | --- | --- |
 | `public/index.html` | Landing page |
-| `public/tavagnasco/` | Pagine bozza su Tavagnasco (non collegate dalla landing, `noindex`) |
-| `public/tavagnasco/index.html` | Scheda del paese: territorio, cosa vedere, tradizioni |
-| `public/tavagnasco/cosa-fare.html` | Sentieri, pump track e sport |
+| `public/tavagnasco/` | Pagina bozza su Tavagnasco (non collegata dalla landing, `noindex`) |
+| `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
+| `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |
+| `public/tavagnasco/media/` | Foto WebP da VisitaTavagnasco |
 | `public/404.html` | Pagina per gli indirizzi inesistenti |
 | `public/styles.css` | Aspetto (legno, solo CSS) |
 | `public/favicon.svg` | Icona SVG |
@@ -66,4 +67,4 @@ La pagina è solo una landing: non ci sono le sezioni programma, espositori, ora
 
 ## Pagine Tavagnasco (bozza)
 
-In `public/tavagnasco/` ci sono due pagine in italiano sul paese (territorio, cosa vedere, dove dormire, dove mangiare, sentieri, sport). Sono bozze: banner «non ancora pubblicata», meta `noindex, nofollow`, nessun link dalla landing. I testi riassumono fonti pubbliche; foto e indirizzi delle schede ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con file WebP in `public/tavagnasco/media/`. Si pubblicano solo quando si decide di collegarle e togliere bozza/`noindex`.
+In `public/tavagnasco/` c’è una pagina unica in italiano sul paese (territorio, cosa vedere, sentieri, sport, dove dormire, dove mangiare). È una bozza: banner «non ancora pubblicata», meta `noindex, nofollow`, nessun link dalla landing. I testi riassumono fonti pubbliche; itinerari dal [Comune](https://www.comune.tavagnasco.to.it/it-it/vivere-il-comune/itinerari); foto e indirizzi ospitalità/attrazioni da [VisitaTavagnasco](https://www.visitatavagnasco.it/it-it/), con WebP in `public/tavagnasco/media/`. Si pubblica solo quando si decide di collegarla e togliere bozza/`noindex`.

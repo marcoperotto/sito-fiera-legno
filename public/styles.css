@@ -353,28 +353,51 @@ h1 .place-line {
 .stamp {
   display: grid;
   place-items: center;
-  margin: 0.85rem 0 0.2rem;
+  margin: 0.35rem 0 0.15rem;
 }
 
-.rings {
-  width: min(100%, 210px);
+.hero-jack {
+  display: block;
+  width: auto;
+  height: 220px;
+  max-width: 100%;
+}
+
+.poster-rest {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.plaques { order: 1; }
+.cast { order: 2; }
+.countdown { order: 3; }
+
+@media (max-width: 63.99rem) {
+  .poster-copy { order: 1; }
+  .announce { order: 2; }
+  .poster-rest { order: 3; }
+  .stamp { order: 4; }
+}
+
+.cast {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+}
+
+.sticker-art {
+  display: block;
+  width: 31%;
   height: auto;
-  animation: wobble 7s ease-in-out infinite;
+  filter: drop-shadow(0 8px 0 rgba(28, 20, 14, 0.08));
 }
 
-.ring {
-  fill: none;
-  stroke: var(--pine);
-  stroke-width: 3.5;
-  stroke-dasharray: 520;
-  stroke-dashoffset: 520;
-  animation: draw 2.2s ease-out forwards;
-}
-
-.ring-b {
-  stroke: var(--wood);
-  animation-delay: 0.25s;
-}
+.sticker-tractor { --tilt: -7deg; transform: rotate(-7deg); }
+.sticker-chipper { --tilt: 4deg; transform: rotate(4deg); }
+.sticker-saw { --tilt: 8deg; transform: rotate(8deg); }
 
 .plaques {
   display: flex;
@@ -577,12 +600,14 @@ h1 .place-line {
   background: #084828;
 }
 
-@keyframes draw {
-  to { stroke-dashoffset: 0; }
+@keyframes bob {
+  50% { transform: translateY(-8px); }
 }
 
-@keyframes wobble {
-  50% { transform: rotate(-4deg) translateY(-6px); }
+@keyframes wiggle {
+  0%, 100% { transform: rotate(var(--tilt, 0deg)); }
+  35% { transform: rotate(calc(var(--tilt, 0deg) - 7deg)) translateY(-6px); }
+  70% { transform: rotate(calc(var(--tilt, 0deg) + 6deg)); }
 }
 
 @keyframes drift {
@@ -598,8 +623,8 @@ h1 .place-line {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .rings {
-    width: min(100%, 260px);
+  .hero-jack {
+    height: 260px;
   }
 }
 
@@ -620,11 +645,27 @@ h1 .place-line {
 
   .poster-copy { grid-area: copy; }
   .announce { grid-area: announce; margin-top: 1.15rem; }
-  .stamp { grid-area: stamp; margin: 0; }
+  .stamp { grid-area: stamp; margin: 0; align-self: center; }
   .poster-rest { grid-area: rest; }
 
-  .rings {
-    width: min(100%, 420px);
+  .hero-jack {
+    width: min(100%, 440px);
+    height: auto;
+  }
+
+  .cast {
+    position: static;
+    display: flex;
+    height: auto;
+    margin-top: 0.85rem;
+    justify-content: flex-start;
+    gap: 0.35rem;
+    pointer-events: auto;
+  }
+
+  .sticker-art {
+    position: static;
+    width: 132px;
   }
 
   h1 .display {
@@ -632,16 +673,25 @@ h1 .place-line {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .rings,
-  .ring,
-  .blob,
-  .chip {
-    animation: none;
+@media (prefers-reduced-motion: no-preference) {
+  .hero-jack {
+    animation: bob 3.4s ease-in-out infinite;
   }
+}
 
-  .ring {
-    stroke-dashoffset: 0;
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hero-jack:hover,
+  .sticker-art:hover {
+    animation: wiggle 0.5s ease-in-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blob,
+  .chip,
+  .hero-jack,
+  .sticker-art {
+    animation: none;
   }
 
   .chip {

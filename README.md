@@ -12,6 +12,7 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | `public/404.html` | Pagina per gli indirizzi inesistenti |
 | `public/styles.css` | Aspetto (legno, solo CSS) |
 | `public/favicon.svg` | Icona SVG |
+| `public/illustrations/` | Adesivi WebP (boscaiolo, trattore, cippatore, motosega), fondo trasparente |
 | `public/fonts/` | Fraunces e Inter, SIL Open Font License, ospitati in locale |
 | `wrangler.jsonc` | Asset statici per Cloudflare Workers (`assets.directory`: `./public`) |
 

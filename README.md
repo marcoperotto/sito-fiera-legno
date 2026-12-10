@@ -9,7 +9,8 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | Percorso | Ruolo |
 | --- | --- |
 | `public/index.html` | Landing page con manifesto ufficiale |
-| `public/media/` | Manifesto ufficiale (WebP) |
+| `public/media/` | Manifesto ufficiale e logo tronco (WebP/PNG) |
+| `public/logo.svg` | Logo ufficiale (versione vettoriale) |
 | `public/tavagnasco/` | Guida a Tavagnasco (collegata dalla landing) |
 | `public/tavagnasco/index.html` | Scheda unica: territorio, cosa vedere, sentieri, sport, dormire, mangiare |
 | `public/tavagnasco/cosa-fare.html` | Reindirizza a `/tavagnasco/#sentieri` (vecchio URL) |

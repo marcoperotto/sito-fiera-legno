@@ -234,16 +234,19 @@ a {
   width: 48px;
   height: 48px;
   flex: none;
+  overflow: hidden;
   background: var(--cream);
   border: 2px solid var(--ink);
   border-radius: 50%;
   box-shadow: 3px 3px 0 var(--ink);
 }
 
+.brand-emblem img,
 .brand-emblem svg {
   display: block;
-  width: 36px;
-  height: 36px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .brand-name {
@@ -1596,18 +1599,21 @@ h1 .place-line {
 
 .hero-actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.95rem 0.85rem;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0.75rem;
   justify-content: center;
-  align-items: flex-start;
+  align-items: stretch;
+  width: min(22rem, 100%);
   margin-top: 0.45rem;
 }
 
 .btn-cta {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   gap: 0.55rem;
+  width: 100%;
   min-height: 52px;
   padding: 0.7rem 1.15rem 0.7rem 1.25rem;
   color: var(--ink);
@@ -1670,10 +1676,15 @@ h1 .place-line {
 }
 
 .cta-stack {
-  display: inline-flex;
+  display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   gap: 0.3rem;
+  width: 100%;
+}
+
+.cta-stack .cta-note {
+  text-align: center;
 }
 
 .cta-note {

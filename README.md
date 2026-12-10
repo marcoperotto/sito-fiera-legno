@@ -9,6 +9,9 @@ Il dominio previsto è `www.fieralegnotavagnasco.it`. DNS, Cloudflare e le impos
 | Percorso | Ruolo |
 | --- | --- |
 | `public/index.html` | Landing page |
+| `public/tavagnasco/` | Pagine bozza su Tavagnasco (non collegate dalla landing, `noindex`) |
+| `public/tavagnasco/index.html` | Scheda del paese: territorio, cosa vedere, tradizioni |
+| `public/tavagnasco/cosa-fare.html` | Sentieri, pump track e sport |
 | `public/404.html` | Pagina per gli indirizzi inesistenti |
 | `public/styles.css` | Aspetto (legno, solo CSS) |
 | `public/favicon.svg` | Icona SVG |
@@ -60,3 +63,7 @@ Aprire `http://127.0.0.1:8765/`. I percorsi di CSS, font e icona sono assoluti d
 Tenuti: italiano, palette legno, anelli, font Fraunces e Inter in locale, icona SVG, pubblicazione da `public/`, date 28 e 29 agosto 2027, conto alla rovescia e trucioli di legno.
 
 La pagina è solo una landing: non ci sono le sezioni programma, espositori, orari, come arrivare, contatti e galleria.
+
+## Pagine Tavagnasco (bozza)
+
+In `public/tavagnasco/` ci sono due pagine in italiano sul paese (territorio, luoghi, sentieri, sport). Sono bozze: banner «non ancora pubblicata», meta `noindex, nofollow`, nessun link dalla landing. I testi riassumono fonti pubbliche, in particolare [comune.tavagnasco.to.it](https://www.comune.tavagnasco.to.it/) e VisitaTavagnasco. Si pubblicano solo quando si decide di collegarle e togliere bozza/`noindex`.

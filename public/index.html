@@ -27,7 +27,7 @@
   <header class="top top-home">
     <div class="wrap top-bar">
       <a class="brand brand-on-dark" href="#inizio">
-        <span class="brand-emblem" aria-hidden="true">
+        <span class="brand-emblem brand-emblem-live" aria-hidden="true">
           <img src="/media/logo-tronco-128.webp" srcset="/media/logo-tronco-128.webp 128w, /media/logo-tronco-256.webp 256w" sizes="48px" width="48" height="48" alt="">
         </span>
         <span class="brand-name">Fiera del Legno</span>
@@ -55,6 +55,13 @@
             fetchpriority="high">
         </picture>
         <div class="hero-media-veil"></div>
+        <div class="hero-ambient" aria-hidden="true">
+          <span class="hero-spark hero-spark-1"></span>
+          <span class="hero-spark hero-spark-2"></span>
+          <span class="hero-spark hero-spark-3"></span>
+          <span class="hero-spark hero-spark-4"></span>
+          <span class="hero-beam"></span>
+        </div>
       </div>
 
       <div class="wrap hero-stage">
@@ -178,10 +185,23 @@
         var minutes = Math.floor(diff / 60000);
         diff -= minutes * 60000;
         var seconds = Math.floor(diff / 1000);
-        units.d.textContent = String(days);
-        units.h.textContent = pad(hours);
-        units.m.textContent = pad(minutes);
-        units.s.textContent = pad(seconds);
+        var next = {
+          d: String(days),
+          h: pad(hours),
+          m: pad(minutes),
+          s: pad(seconds)
+        };
+        Object.keys(next).forEach(function (key) {
+          if (units[key].textContent !== next[key]) {
+            units[key].textContent = next[key];
+            var cell = units[key].closest(".unit");
+            if (cell) {
+              cell.classList.remove("is-ticking");
+              void cell.offsetWidth;
+              cell.classList.add("is-ticking");
+            }
+          }
+        });
         live.hidden = false;
         status.hidden = true;
         speak(days + " giorni, " + hours + " ore e " + minutes + " minuti");

@@ -1638,11 +1638,11 @@ h1 .place-line {
 
 .hero-spark {
   position: absolute;
-  width: 0.42rem;
-  height: 0.42rem;
+  width: 0.55rem;
+  height: 0.55rem;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(232, 192, 122, 0.95) 0%, rgba(232, 192, 122, 0.15) 55%, transparent 70%);
-  box-shadow: 0 0 12px rgba(232, 192, 122, 0.55);
+  background: radial-gradient(circle, rgba(250, 246, 239, 0.95) 0%, rgba(232, 192, 122, 0.55) 40%, transparent 72%);
+  box-shadow: 0 0 16px rgba(232, 192, 122, 0.7);
   opacity: 0;
   animation: spark-float 9s ease-in-out infinite;
 }
@@ -1656,8 +1656,8 @@ h1 .place-line {
 .hero-spark-2 {
   left: 78%;
   top: 22%;
-  width: 0.3rem;
-  height: 0.3rem;
+  width: 0.4rem;
+  height: 0.4rem;
   animation-delay: 2.2s;
   animation-duration: 11s;
 }
@@ -1665,8 +1665,8 @@ h1 .place-line {
 .hero-spark-3 {
   left: 62%;
   top: 48%;
-  width: 0.36rem;
-  height: 0.36rem;
+  width: 0.48rem;
+  height: 0.48rem;
   animation-delay: 4.1s;
   animation-duration: 10s;
 }
@@ -1674,8 +1674,8 @@ h1 .place-line {
 .hero-spark-4 {
   left: 28%;
   top: 58%;
-  width: 0.28rem;
-  height: 0.28rem;
+  width: 0.36rem;
+  height: 0.36rem;
   animation-delay: 1.3s;
   animation-duration: 12s;
 }
@@ -1826,9 +1826,10 @@ h1 .place-line {
   bottom: -0.18em;
   height: 1.5px;
   background: currentColor;
-  transform: scaleX(0.28);
+  opacity: 0.45;
+  transform: scaleX(1);
   transform-origin: center;
-  transition: transform 0.28s ease, background-color 0.2s ease;
+  transition: opacity 0.28s ease, transform 0.28s ease, background-color 0.2s ease;
 }
 
 .text-link-on-dark:hover,
@@ -1838,7 +1839,8 @@ h1 .place-line {
 
 .text-link-on-dark:hover::after,
 .text-link-on-dark:focus-visible::after {
-  transform: scaleX(1);
+  opacity: 1;
+  transform: scaleX(1.02);
 }
 
 .btn-cta {

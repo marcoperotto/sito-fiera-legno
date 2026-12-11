@@ -1037,13 +1037,20 @@ h1 .place-line {
   width: min(22rem, 100%);
 }
 
-.expo-back {
+.expo-back,
+.page-end-actions {
   display: flex;
+  flex-direction: column;
+  align-items: stretch;
   justify-content: center;
+  gap: 0.75rem;
+  width: min(22rem, 100%);
+  margin-inline: auto;
 }
 
-.expo-back .btn-cta {
-  width: min(22rem, 100%);
+.expo-back .btn-cta,
+.page-end-actions .btn-cta {
+  width: 100%;
 }
 
 .page-tavagnasco .wrap {
@@ -1578,7 +1585,8 @@ h1 .place-line {
   gap: 1.35rem;
 }
 
-.expo-back {
+.expo-back,
+.page-end-actions {
   margin-top: 1.25rem;
 }
 

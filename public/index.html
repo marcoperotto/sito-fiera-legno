@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fiera del Legno di Tavagnasco · 28-29 agosto 2027</title>
   <meta name="description" content="Fiera del Legno di Tavagnasco, edizione 2027: sabato 28 e domenica 29 agosto. Tradizione, lavoro, territorio, futuro.">
-  <meta name="theme-color" content="#6b3e1f">
+  <meta name="theme-color" content="#3a2416">
   <meta property="og:title" content="Fiera del Legno di Tavagnasco 2027">
   <meta property="og:description" content="Sabato 28 e domenica 29 agosto 2027 · Tavagnasco (Torino). Il valore di un territorio in ogni venatura.">
   <meta property="og:locale" content="it_IT">
@@ -13,7 +13,8 @@
   <meta property="og:image" content="/media/manifesto-1080.webp">
   <link rel="preload" href="/fonts/fraunces-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/media/manifesto-1080.webp" as="image" type="image/webp" imagesrcset="/media/manifesto-720.webp 720w, /media/manifesto-1080.webp 1080w, /media/manifesto.webp 1025w" imagesizes="(min-width: 48rem) min(40rem, 70vw), 100vw">
+  <link rel="preload" href="/media/hero-atmosfera-1280.webp" as="image" type="image/webp" imagesrcset="/media/hero-atmosfera-768.webp 768w, /media/hero-atmosfera-1280.webp 1280w, /media/hero-atmosfera-1920.webp 1920w" imagesizes="100vw" media="(min-width: 48rem)">
+  <link rel="preload" href="/media/hero-atmosfera-mobile-1080.webp" as="image" type="image/webp" imagesrcset="/media/hero-atmosfera-mobile-720.webp 720w, /media/hero-atmosfera-mobile-1080.webp 1080w" imagesizes="100vw" media="(max-width: 47.99rem)">
   <link rel="icon" href="/favicon.ico?v=2" sizes="any">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="/favicon.png?v=2" type="image/png" sizes="48x48">
@@ -23,10 +24,10 @@
 <body class="page-home">
   <a class="skip" href="#contenuto">Vai al contenuto</a>
 
-  <header class="top">
+  <header class="top top-home">
     <div class="wrap top-bar">
-      <a class="brand" href="#inizio">
-        <span class="brand-emblem" aria-hidden="true">
+      <a class="brand brand-on-dark" href="#inizio">
+        <span class="brand-emblem brand-emblem-live" aria-hidden="true">
           <img src="/media/logo-tronco-128.webp" srcset="/media/logo-tronco-128.webp 128w, /media/logo-tronco-256.webp 256w" sizes="48px" width="48" height="48" alt="">
         </span>
         <span class="brand-name">Fiera del Legno</span>
@@ -35,38 +36,50 @@
   </header>
 
   <main id="contenuto" tabindex="-1">
-    <section class="hero hero-manifesto" id="inizio" aria-labelledby="titolo-fiera">
-      <div class="wrap hero-intro">
-        <p class="hero-pillars">Tradizione · Lavoro · Territorio · Futuro</p>
+    <section class="hero hero-atmosphere" id="inizio" aria-labelledby="titolo-fiera">
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source
+            media="(max-width: 47.99rem)"
+            srcset="/media/hero-atmosfera-mobile-720.webp 720w, /media/hero-atmosfera-mobile-1080.webp 1080w"
+            sizes="100vw">
+          <img
+            class="hero-media-img"
+            src="/media/hero-atmosfera-1280.webp"
+            srcset="/media/hero-atmosfera-768.webp 768w, /media/hero-atmosfera-1280.webp 1280w, /media/hero-atmosfera-1920.webp 1920w"
+            sizes="100vw"
+            width="1280"
+            height="716"
+            alt=""
+            decoding="async"
+            fetchpriority="high">
+        </picture>
+        <div class="hero-media-veil"></div>
+        <div class="hero-ambient" aria-hidden="true">
+          <span class="hero-spark hero-spark-1"></span>
+          <span class="hero-spark hero-spark-2"></span>
+          <span class="hero-spark hero-spark-3"></span>
+          <span class="hero-spark hero-spark-4"></span>
+          <span class="hero-beam"></span>
+        </div>
+      </div>
+
+      <div class="wrap hero-stage">
         <h1 id="titolo-fiera" class="hero-brand">
           <span class="hero-brand-main">Fiera del Legno</span>
           <span class="hero-brand-sub">di Tavagnasco</span>
         </h1>
         <p class="hero-motto">Il valore di un territorio in ogni venatura</p>
-      </div>
 
-      <figure class="manifesto">
-        <img
-          class="manifesto-img"
-          src="/media/manifesto-1080.webp"
-          srcset="/media/manifesto-720.webp 720w, /media/manifesto-1080.webp 1080w, /media/manifesto.webp 1025w"
-          sizes="(min-width: 48rem) min(40rem, 70vw), 100vw"
-          width="1025"
-          height="1535"
-          alt="Manifesto ufficiale della Fiera del Legno di Tavagnasco 2027: esposizione macchinari, lavorazioni dal vivo, artigianato, conferenze. Tavagnasco, 28 e 29 agosto 2027."
-          decoding="async"
-          fetchpriority="high">
-      </figure>
-
-      <div class="wrap hero-meta">
-        <p class="hero-when">
-          <time datetime="2027-08-28">28</time>
-          –
-          <time datetime="2027-08-29">29 agosto 2027</time>
+        <p class="hero-meta">
+          <span class="hero-meta-when">
+            <time datetime="2027-08-28">28</time>–<time datetime="2027-08-29">29 agosto 2027</time>
+          </span>
+          <span class="hero-meta-sep" aria-hidden="true">·</span>
+          <span class="hero-meta-place">Tavagnasco (Torino)</span>
         </p>
-        <p class="hero-where">Tavagnasco (Torino), Piemonte</p>
 
-        <div id="countdown" class="countdown">
+        <div id="countdown" class="countdown countdown-on-dark countdown-soft">
           <p class="countdown-fallback">Il conto alla rovescia richiede JavaScript. Le date della fiera sono indicate sopra.</p>
           <div class="countdown-live" hidden>
             <p class="sr-only" id="countdown-text" aria-live="polite"></p>
@@ -81,26 +94,27 @@
         </div>
 
         <div class="hero-actions">
-          <a class="btn-cta btn-cta-dark" href="/tavagnasco/">
-            <span class="btn-cta-label">Scopri il Paese</span>
-            <span class="btn-cta-go" aria-hidden="true">→</span>
-          </a>
           <a class="btn-cta" href="/espositori/">
             <span class="btn-cta-label">Per gli espositori</span>
             <span class="btn-cta-go" aria-hidden="true">→</span>
           </a>
-          <span class="cta-stack" id="programma">
-            <span class="btn-cta btn-cta-soon" aria-disabled="true">
-              <span class="btn-cta-label">Programma</span>
-            </span>
-            <span class="cta-note">in via di definizione</span>
-          </span>
+          <a class="hero-link-secondary" href="/tavagnasco/">
+            Scopri il Paese
+            <span aria-hidden="true">→</span>
+          </a>
+          <p class="hero-programma" id="programma">
+            Programma <span class="hero-programma-note">in via di definizione</span>
+          </p>
         </div>
+
+        <p class="hero-secondary">
+          <a class="text-link-on-dark" href="/manifesto/">Scarica il manifesto ufficiale</a>
+        </p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer site-footer-home">
     <div class="wrap footer-bar footer-bar-center">
       <div class="footer-copy">
         <p>Fiera del Legno di Tavagnasco · <span class="nowrap">28–29 agosto 2027</span></p>
@@ -168,10 +182,23 @@
         var minutes = Math.floor(diff / 60000);
         diff -= minutes * 60000;
         var seconds = Math.floor(diff / 1000);
-        units.d.textContent = String(days);
-        units.h.textContent = pad(hours);
-        units.m.textContent = pad(minutes);
-        units.s.textContent = pad(seconds);
+        var next = {
+          d: String(days),
+          h: pad(hours),
+          m: pad(minutes),
+          s: pad(seconds)
+        };
+        Object.keys(next).forEach(function (key) {
+          if (units[key].textContent !== next[key]) {
+            units[key].textContent = next[key];
+            var cell = units[key].closest(".unit");
+            if (cell) {
+              cell.classList.remove("is-ticking");
+              void cell.offsetWidth;
+              cell.classList.add("is-ticking");
+            }
+          }
+        });
         live.hidden = false;
         status.hidden = true;
         speak(days + " giorni, " + hours + " ore e " + minutes + " minuti");

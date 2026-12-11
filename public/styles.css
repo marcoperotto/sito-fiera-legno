@@ -1007,8 +1007,7 @@ h1 .place-line {
 
 @media (max-width: 47.99rem) {
   .page-tavagnasco .place-section,
-  .page-tavagnasco .fold,
-  .page-tavagnasco .fold-cta-row {
+  .page-tavagnasco .fold {
     scroll-margin-top: 9.5rem;
   }
 
@@ -1109,18 +1108,6 @@ h1 .place-line {
   color: var(--ink) !important;
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 var(--ink);
-}
-
-.fold-cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  align-items: center;
-  scroll-margin-top: 5.75rem;
-}
-
-.fold-cta-row .text-cta {
-  margin-top: 0;
 }
 
 .spot-list {

@@ -1119,6 +1119,11 @@ h1 .place-line {
   max-width: 40rem;
 }
 
+.prose-center {
+  margin-inline: auto;
+  text-align: center;
+}
+
 .prose h2 {
   margin: 0 0 0.85rem;
   font-family: "Fraunces", Georgia, serif;

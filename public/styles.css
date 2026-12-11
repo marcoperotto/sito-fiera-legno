@@ -1108,6 +1108,17 @@ h1 .place-line {
   box-shadow: 5px 5px 0 var(--ink);
 }
 
+.fold-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: center;
+}
+
+.fold-cta-row .text-cta {
+  margin-top: 0;
+}
+
 .spot-list {
   margin: 0.35rem 0 0;
   padding: 0;

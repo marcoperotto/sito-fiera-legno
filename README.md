@@ -75,6 +75,21 @@ Il sito è statico in `public/`. In repo ci sono `firebase.json` e `.firebaserc`
 
 `public/404.html` viene usata automaticamente per gli indirizzi inesistenti. Puoi tenere Cloudflare e Firebase in parallelo finché non sposti il DNS su Firebase.
 
+#### Firebase MCP (agente Cursor / Cloud Agent)
+
+Per far usare all’agente gli strumenti Firebase (Hosting, deploy, domini):
+
+1. **Plugin Firebase** (consigliato): Cursor Marketplace → **Firebase** → installa (MCP + skill).  
+   Documentazione: [Firebase MCP server](https://firebase.google.com/docs/ai-assistance/mcp-server).
+
+2. **Cloud Agent** (repo solo su GitHub): il file `.cursor/mcp.json` in repo non basta da solo. Apri [il tuo ambiente Cloud Agents](https://cursor.com/dashboard/cloud-agents/environments/e/fe2bef4f-f478-11f1-a83f-1254d1a6b4db) → **Plugins & MCP** → abilita **Firebase** (stesso server `npx firebase-tools@latest mcp`, opzione `--only hosting` se disponibile nel pannello).
+
+3. **Accesso Google**: alla prima richiesta, completa il login con l’account del progetto **fiera-del-legno** (stesso della console Firebase).
+
+4. **Contesto progetto**: in repo ci sono già `firebase.json` e `.firebaserc` (`fiera-del-legno`). Avvia una **nuova** chat agente sul repo dopo aver abilitato MCP.
+
+5. **Deploy in CI** resta separato: il secret GitHub `FIREBASE_SERVICE_ACCOUNT` serve solo alla Action, non all’MCP.
+
 #### Deploy da GitHub Actions (senza PC)
 
 1. Firebase Console → **Impostazioni progetto** → **Account di servizio** → **Genera nuova chiave privata** (JSON).

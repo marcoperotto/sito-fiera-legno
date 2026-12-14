@@ -85,6 +85,14 @@ Il sito è statico in `public/`. In repo ci sono `firebase.json` e `.firebaserc`
 
 URL atteso: `https://fiera-del-legno.web.app` (e `https://fiera-del-legno.firebaseapp.com`).
 
+#### `www` principale e redirect dall’apex
+
+Non si imposta nel repo: in **Firebase Console** → **Hosting** → **Domini personalizzati**.
+
+1. **`www.fieralegnotavagnasco.it`** deve restare **Connesso** (serve il sito).
+2. Per **`fieralegnotavagnasco.it`**: se oggi è un dominio che **serve** il sito, rimuovilo e aggiungilo di nuovo scegliendo **Reindirizza** verso `https://www.fieralegnotavagnasco.it` (opzione al primo passo della procedura guidata). I record DNS su Cloudflare (A + TXT) restano quelli già usati per l’apex.
+3. Dopo ogni cambio dominio, se l’apex mostra *Site Not Found*, rilancia **Deploy Firebase Hosting** su GitHub (push su `public/` o **Run workflow**).
+
 ## Anteprima in locale
 
 Dalla cartella `public`:

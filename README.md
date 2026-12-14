@@ -53,6 +53,28 @@ Nessun comando di build. La cartella da pubblicare è `public`.
 
 Il blocco `previews` è vuoto di proposito. Workers Builds, sui branch diversi da `main`, esegue `npx wrangler preview`, e quel comando si ferma se il blocco manca. `npx wrangler deploy` (il comando del branch di produzione) non lo richiede. Gli asset non vanno ripetuti dentro `previews`.
 
+### Firebase Hosting (alternativa)
+
+Il sito è statico in `public/`. In repo ci sono `firebase.json` e `.firebaserc` (progetto predefinito: `fiera-del-legno`; vedi anche `.firebaserc.example` se serve un altro ambiente).
+
+1. **Account e CLI** (solo se fai deploy da terminale; con Cloud Agent e MCP Firebase non serve il clone in locale):
+   ```bash
+   npm install -g firebase-tools
+   firebase login
+   ```
+2. **Progetto**: `.firebaserc` punta già a `fiera-del-legno`. Per un altro progetto, modifica quel file o esegui `firebase use --add`.
+3. **Anteprima locale**:
+   ```bash
+   firebase emulators:start --only hosting
+   ```
+4. **Pubblicazione**:
+   ```bash
+   firebase deploy --only hosting
+   ```
+   L’URL sarà tipo `https://<project-id>.web.app` (o il dominio personalizzato se l’hai collegato in Hosting).
+
+`public/404.html` viene usata automaticamente per gli indirizzi inesistenti. Puoi tenere Cloudflare e Firebase in parallelo finché non sposti il DNS su Firebase.
+
 ## Anteprima in locale
 
 Dalla cartella `public`:

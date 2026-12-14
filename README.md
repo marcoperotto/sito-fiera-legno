@@ -55,18 +55,14 @@ Il blocco `previews` è vuoto di proposito. Workers Builds, sui branch diversi d
 
 ### Firebase Hosting (alternativa)
 
-Il sito è statico in `public/`. In repo ci sono `firebase.json` e `.firebaserc.example`.
+Il sito è statico in `public/`. In repo ci sono `firebase.json` e `.firebaserc` (progetto predefinito: `fiera-del-legno`; vedi anche `.firebaserc.example` se serve un altro ambiente).
 
-1. **Account e CLI** (anche su Windows, da PowerShell o CMD):
+1. **Account e CLI** (solo se fai deploy da terminale; con Cloud Agent e MCP Firebase non serve il clone in locale):
    ```bash
    npm install -g firebase-tools
    firebase login
    ```
-2. **Progetto**: nella console Firebase, **Impostazioni progetto** → copia il **Project ID**. Nella root del repository:
-   ```bash
-   copy .firebaserc.example .firebaserc
-   ```
-   Sostituisci `INSERISCI_QUI_IL_PROJECT_ID` con il Project ID (oppure `firebase use --add` e scegli il progetto «fiera del legno»).
+2. **Progetto**: `.firebaserc` punta già a `fiera-del-legno`. Per un altro progetto, modifica quel file o esegui `firebase use --add`.
 3. **Anteprima locale**:
    ```bash
    firebase emulators:start --only hosting

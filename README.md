@@ -75,6 +75,16 @@ Il sito è statico in `public/`. In repo ci sono `firebase.json` e `.firebaserc`
 
 `public/404.html` viene usata automaticamente per gli indirizzi inesistenti. Puoi tenere Cloudflare e Firebase in parallelo finché non sposti il DNS su Firebase.
 
+#### Deploy da GitHub Actions (senza PC)
+
+1. Firebase Console → **Impostazioni progetto** → **Account di servizio** → **Genera nuova chiave privata** (JSON).
+2. Su GitHub: repo **sito-fiera-legno** → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**  
+   Nome: `FIREBASE_SERVICE_ACCOUNT` — incolla tutto il contenuto del file JSON.
+3. Su GitHub → **Actions** → **Deploy Firebase Hosting** → **Run workflow** (branch `main`).  
+   Oppure: ogni push su `main` che tocca `public/` rilancia il deploy.
+
+URL atteso: `https://fiera-del-legno.web.app` (e `https://fiera-del-legno.firebaseapp.com`).
+
 ## Anteprima in locale
 
 Dalla cartella `public`:

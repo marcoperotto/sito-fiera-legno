@@ -3,6 +3,16 @@
     "public": "public",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": false,
+    "redirects": [
+      {
+        "source": "/**",
+        "destination": "https://www.fieralegnotavagnasco.it/:splat",
+        "type": 301,
+        "condition": {
+          "host": ["fieralegnotavagnasco.it"]
+        }
+      }
+    ]
   }
 }
